@@ -1,4 +1,4 @@
-FROM php:8.5-apache@sha256:974e3a920309308e1690ed607e6cc3061d6906f90cc8d30fe519daa48bccf101
+FROM php:8.6-apache@sha256:17e914da4f48db2a395f3a9e69206cd311b2d8dfdebc802477a31a69a246ecff
 
 # This image is deliberately vulnerable at the application layer. Keep the
 # runtime current so unrelated, accidental vulnerabilities do not become part
